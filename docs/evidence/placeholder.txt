@@ -1,0 +1,4 @@
+Chụp ảnh màn hình giao diện và kết quả test rồi lưu vào thư mục này.
+1. evidence_bug_repro.png (Ảnh lỗi tính tiền 17.000đ)
+2. evidence_fix_verified.png (Ảnh sau khi sửa tính đúng 30.000đ)
+3. evidence_new_feature.png (Ảnh giao diện có thêm ô Số điện thoại)
